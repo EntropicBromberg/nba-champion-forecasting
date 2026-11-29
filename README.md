@@ -11,7 +11,7 @@ As a long-time basketball fan and lover of basketball analytics, I wanted to und
 ## Championship probabilities
 
 <!-- FORECAST:START -->
-**Latest successful primary forecast** · Games through **2026-11-27** · Refreshed **2026-11-28 22:21 UTC**
+**Latest successful primary forecast** · Games through **2026-11-28** · Refreshed **2026-11-29 22:21 UTC**
 
 ![Primary model championship probabilities](reports/title_probabilities.svg)
 
@@ -20,34 +20,34 @@ As a long-time basketball fan and lover of basketball analytics, I wanted to und
 
 | Team | Championship probability |
 |---|---:|
-| San Antonio Spurs | 42.74% |
-| Denver Nuggets | 10.49% |
-| Boston Celtics | 9.68% |
-| Detroit Pistons | 9.13% |
-| New York Knicks | 6.97% |
-| Los Angeles Lakers | 5.60% |
-| Oklahoma City Thunder | 5.53% |
-| Houston Rockets | 4.70% |
-| Philadelphia 76ers | 1.82% |
-| Minnesota Timberwolves | 1.30% |
-| Portland Trail Blazers | 0.88% |
-| Miami Heat | 0.84% |
-| Cleveland Cavaliers | 0.24% |
+| San Antonio Spurs | 42.02% |
+| Denver Nuggets | 11.14% |
+| Boston Celtics | 10.58% |
+| Detroit Pistons | 8.56% |
+| Houston Rockets | 8.34% |
+| New York Knicks | 6.99% |
+| Los Angeles Lakers | 4.88% |
+| Oklahoma City Thunder | 2.75% |
+| Philadelphia 76ers | 1.45% |
+| Minnesota Timberwolves | 1.16% |
+| Portland Trail Blazers | 1.02% |
+| Miami Heat | 0.81% |
+| Cleveland Cavaliers | 0.21% |
 | Atlanta Hawks | 0.07% |
-| Memphis Grizzlies | 0.01% |
-| Orlando Magic | 0.00% |
-| Phoenix Suns | 0.00% |
+| Orlando Magic | 0.01% |
+| Phoenix Suns | 0.01% |
+| Toronto Raptors | 0.00% |
+| Dallas Mavericks | 0.00% |
+| Golden State Warriors | 0.00% |
+| Memphis Grizzlies | 0.00% |
 | Brooklyn Nets | 0.00% |
 | Chicago Bulls | 0.00% |
 | Charlotte Hornets | 0.00% |
-| Dallas Mavericks | 0.00% |
-| Golden State Warriors | 0.00% |
 | Indiana Pacers | 0.00% |
 | Los Angeles Clippers | 0.00% |
 | Milwaukee Bucks | 0.00% |
 | New Orleans Pelicans | 0.00% |
 | Sacramento Kings | 0.00% |
-| Toronto Raptors | 0.00% |
 | Utah Jazz | 0.00% |
 | Washington Wizards | 0.00% |
 
