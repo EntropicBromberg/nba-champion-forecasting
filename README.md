@@ -11,7 +11,7 @@ As a long-time basketball fan and lover of basketball analytics, I wanted to und
 ## Championship probabilities
 
 <!-- FORECAST:START -->
-**Latest successful primary forecast** · Games through **2026-12-02** · Refreshed **2026-12-03 17:33 UTC**
+**Latest successful primary forecast** · Games through **2026-12-03** · Refreshed **2026-12-04 22:49 UTC**
 
 ![Primary model championship probabilities](reports/title_probabilities.svg)
 
@@ -20,28 +20,28 @@ As a long-time basketball fan and lover of basketball analytics, I wanted to und
 
 | Team | Championship probability |
 |---|---:|
-| San Antonio Spurs | 46.18% |
-| Houston Rockets | 12.02% |
-| Detroit Pistons | 9.74% |
-| Boston Celtics | 8.82% |
-| Los Angeles Lakers | 8.40% |
+| San Antonio Spurs | 46.33% |
+| Houston Rockets | 11.96% |
+| Detroit Pistons | 9.40% |
+| Boston Celtics | 9.16% |
+| Los Angeles Lakers | 7.77% |
 | Denver Nuggets | 3.61% |
-| Philadelphia 76ers | 3.40% |
-| Oklahoma City Thunder | 2.56% |
-| Minnesota Timberwolves | 1.95% |
-| New York Knicks | 1.29% |
-| Miami Heat | 1.17% |
-| Portland Trail Blazers | 0.53% |
-| Atlanta Hawks | 0.18% |
-| Cleveland Cavaliers | 0.10% |
+| Philadelphia 76ers | 3.59% |
+| Oklahoma City Thunder | 2.51% |
+| Minnesota Timberwolves | 2.02% |
+| Miami Heat | 1.49% |
+| New York Knicks | 1.24% |
+| Portland Trail Blazers | 0.59% |
+| Atlanta Hawks | 0.17% |
+| Cleveland Cavaliers | 0.15% |
 | Orlando Magic | 0.01% |
-| Toronto Raptors | 0.01% |
+| Dallas Mavericks | 0.01% |
+| Toronto Raptors | 0.00% |
 | Memphis Grizzlies | 0.00% |
-| Chicago Bulls | 0.00% |
-| Golden State Warriors | 0.00% |
 | Brooklyn Nets | 0.00% |
+| Chicago Bulls | 0.00% |
 | Charlotte Hornets | 0.00% |
-| Dallas Mavericks | 0.00% |
+| Golden State Warriors | 0.00% |
 | Indiana Pacers | 0.00% |
 | Los Angeles Clippers | 0.00% |
 | Milwaukee Bucks | 0.00% |
