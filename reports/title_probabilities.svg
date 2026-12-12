@@ -1,57 +1,57 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="528" viewBox="0 0 960 528" role="img" aria-labelledby="title description">
 <title id="title">NBA championship probabilities — primary forecast</title>
-<desc id="description">Top twelve teams. Games through 2026-12-08. All thirty probabilities appear in the README table.</desc>
+<desc id="description">Top twelve teams. Games through 2026-12-10. All thirty probabilities appear in the README table.</desc>
 <rect width="960" height="528" rx="16" fill="#101c2c"/>
 <g font-family="Arial, sans-serif">
 <text x="28" y="38" fill="#f5f8fc" font-size="23" font-weight="700">NBA Championship Forecast</text>
-<text x="28" y="66" fill="#b5c7da" font-size="14">Games through 2026-12-08 · 50,000 season paths · Primary model</text>
+<text x="28" y="66" fill="#b5c7da" font-size="14">Games through 2026-12-10 · 50,000 season paths · Primary model</text>
 <text x="28" y="107" fill="#e4edf7" font-size="14">San Antonio Spurs</text>
 <rect x="286" y="90" width="520" height="23" rx="4" fill="#203349"/>
-<rect x="286" y="90" width="499.91" height="23" rx="4" fill="#4ed1bd"/>
-<text x="828" y="107" fill="#f5f8fc" font-size="15" font-weight="700">48.07%</text>
-<text x="28" y="141" fill="#e4edf7" font-size="14">Boston Celtics</text>
+<rect x="286" y="90" width="446.3" height="23" rx="4" fill="#4ed1bd"/>
+<text x="828" y="107" fill="#f5f8fc" font-size="15" font-weight="700">51.50%</text>
+<text x="28" y="141" fill="#e4edf7" font-size="14">Houston Rockets</text>
 <rect x="286" y="124" width="520" height="23" rx="4" fill="#203349"/>
-<rect x="286" y="124" width="161.05" height="23" rx="4" fill="#4ed1bd"/>
-<text x="828" y="141" fill="#f5f8fc" font-size="15" font-weight="700">15.49%</text>
-<text x="28" y="175" fill="#e4edf7" font-size="14">Houston Rockets</text>
+<rect x="286" y="124" width="116.81" height="23" rx="4" fill="#4ed1bd"/>
+<text x="828" y="141" fill="#f5f8fc" font-size="15" font-weight="700">13.48%</text>
+<text x="28" y="175" fill="#e4edf7" font-size="14">Boston Celtics</text>
 <rect x="286" y="158" width="520" height="23" rx="4" fill="#203349"/>
-<rect x="286" y="158" width="123.88" height="23" rx="4" fill="#4ed1bd"/>
-<text x="828" y="175" fill="#f5f8fc" font-size="15" font-weight="700">11.91%</text>
-<text x="28" y="209" fill="#e4edf7" font-size="14">Los Angeles Lakers</text>
+<rect x="286" y="158" width="114.23" height="23" rx="4" fill="#4ed1bd"/>
+<text x="828" y="175" fill="#f5f8fc" font-size="15" font-weight="700">13.18%</text>
+<text x="28" y="209" fill="#e4edf7" font-size="14">Detroit Pistons</text>
 <rect x="286" y="192" width="520" height="23" rx="4" fill="#203349"/>
-<rect x="286" y="192" width="76.54" height="23" rx="4" fill="#4ed1bd"/>
-<text x="828" y="209" fill="#f5f8fc" font-size="15" font-weight="700">7.36%</text>
-<text x="28" y="243" fill="#e4edf7" font-size="14">Detroit Pistons</text>
+<rect x="286" y="192" width="61.45" height="23" rx="4" fill="#4ed1bd"/>
+<text x="828" y="209" fill="#f5f8fc" font-size="15" font-weight="700">7.09%</text>
+<text x="28" y="243" fill="#e4edf7" font-size="14">Los Angeles Lakers</text>
 <rect x="286" y="226" width="520" height="23" rx="4" fill="#203349"/>
-<rect x="286" y="226" width="64.04" height="23" rx="4" fill="#4ed1bd"/>
-<text x="828" y="243" fill="#f5f8fc" font-size="15" font-weight="700">6.16%</text>
-<text x="28" y="277" fill="#e4edf7" font-size="14">Denver Nuggets</text>
+<rect x="286" y="226" width="57.34" height="23" rx="4" fill="#4ed1bd"/>
+<text x="828" y="243" fill="#f5f8fc" font-size="15" font-weight="700">6.62%</text>
+<text x="28" y="277" fill="#e4edf7" font-size="14">Oklahoma City Thunder</text>
 <rect x="286" y="260" width="520" height="23" rx="4" fill="#203349"/>
-<rect x="286" y="260" width="29.12" height="23" rx="4" fill="#4ed1bd"/>
-<text x="828" y="277" fill="#f5f8fc" font-size="15" font-weight="700">2.80%</text>
-<text x="28" y="311" fill="#e4edf7" font-size="14">Philadelphia 76ers</text>
+<rect x="286" y="260" width="18.23" height="23" rx="4" fill="#4ed1bd"/>
+<text x="828" y="277" fill="#f5f8fc" font-size="15" font-weight="700">2.10%</text>
+<text x="28" y="311" fill="#e4edf7" font-size="14">Denver Nuggets</text>
 <rect x="286" y="294" width="520" height="23" rx="4" fill="#203349"/>
-<rect x="286" y="294" width="22.84" height="23" rx="4" fill="#4ed1bd"/>
-<text x="828" y="311" fill="#f5f8fc" font-size="15" font-weight="700">2.20%</text>
-<text x="28" y="345" fill="#e4edf7" font-size="14">Minnesota Timberwolves</text>
+<rect x="286" y="294" width="14.54" height="23" rx="4" fill="#4ed1bd"/>
+<text x="828" y="311" fill="#f5f8fc" font-size="15" font-weight="700">1.68%</text>
+<text x="28" y="345" fill="#e4edf7" font-size="14">Philadelphia 76ers</text>
 <rect x="286" y="328" width="520" height="23" rx="4" fill="#203349"/>
-<rect x="286" y="328" width="22.42" height="23" rx="4" fill="#4ed1bd"/>
-<text x="828" y="345" fill="#f5f8fc" font-size="15" font-weight="700">2.16%</text>
-<text x="28" y="379" fill="#e4edf7" font-size="14">Oklahoma City Thunder</text>
+<rect x="286" y="328" width="13.24" height="23" rx="4" fill="#4ed1bd"/>
+<text x="828" y="345" fill="#f5f8fc" font-size="15" font-weight="700">1.53%</text>
+<text x="28" y="379" fill="#e4edf7" font-size="14">Miami Heat</text>
 <rect x="286" y="362" width="520" height="23" rx="4" fill="#203349"/>
-<rect x="286" y="362" width="18.26" height="23" rx="4" fill="#4ed1bd"/>
-<text x="828" y="379" fill="#f5f8fc" font-size="15" font-weight="700">1.76%</text>
-<text x="28" y="413" fill="#e4edf7" font-size="14">New York Knicks</text>
+<rect x="286" y="362" width="9.27" height="23" rx="4" fill="#4ed1bd"/>
+<text x="828" y="379" fill="#f5f8fc" font-size="15" font-weight="700">1.07%</text>
+<text x="28" y="413" fill="#e4edf7" font-size="14">Minnesota Timberwolves</text>
 <rect x="286" y="396" width="520" height="23" rx="4" fill="#203349"/>
-<rect x="286" y="396" width="8.49" height="23" rx="4" fill="#4ed1bd"/>
-<text x="828" y="413" fill="#f5f8fc" font-size="15" font-weight="700">0.82%</text>
-<text x="28" y="447" fill="#e4edf7" font-size="14">Miami Heat</text>
+<rect x="286" y="396" width="6.59" height="23" rx="4" fill="#4ed1bd"/>
+<text x="828" y="413" fill="#f5f8fc" font-size="15" font-weight="700">0.76%</text>
+<text x="28" y="447" fill="#e4edf7" font-size="14">New York Knicks</text>
 <rect x="286" y="430" width="520" height="23" rx="4" fill="#203349"/>
-<rect x="286" y="430" width="6.95" height="23" rx="4" fill="#4ed1bd"/>
-<text x="828" y="447" fill="#f5f8fc" font-size="15" font-weight="700">0.67%</text>
+<rect x="286" y="430" width="5.51" height="23" rx="4" fill="#4ed1bd"/>
+<text x="828" y="447" fill="#f5f8fc" font-size="15" font-weight="700">0.64%</text>
 <text x="28" y="481" fill="#e4edf7" font-size="14">Portland Trail Blazers</text>
 <rect x="286" y="464" width="520" height="23" rx="4" fill="#203349"/>
-<rect x="286" y="464" width="3.66" height="23" rx="4" fill="#4ed1bd"/>
-<text x="828" y="481" fill="#f5f8fc" font-size="15" font-weight="700">0.35%</text>
-<text x="28" y="510" fill="#b5c7da" font-size="12">Model estimates, not sportsbook odds. Bar scale: 0–50%. Forecast timestamp is shown in the README.</text>
+<rect x="286" y="464" width="1.72" height="23" rx="4" fill="#4ed1bd"/>
+<text x="828" y="481" fill="#f5f8fc" font-size="15" font-weight="700">0.20%</text>
+<text x="28" y="510" fill="#b5c7da" font-size="12">Model estimates, not sportsbook odds. Bar scale: 0–60%. Forecast timestamp is shown in the README.</text>
 </g></svg>
