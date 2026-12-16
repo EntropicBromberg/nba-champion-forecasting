@@ -11,7 +11,7 @@ As a long-time basketball fan and lover of basketball analytics, I wanted to und
 ## Championship probabilities
 
 <!-- FORECAST:START -->
-**Latest successful primary forecast** · Games through **2026-12-14** · Refreshed **2026-12-15 12:16 UTC**
+**Latest successful primary forecast** · Games through **2026-12-15** · Refreshed **2026-12-16 22:52 UTC**
 
 ![Primary model championship probabilities](reports/title_probabilities.svg)
 
@@ -20,33 +20,33 @@ As a long-time basketball fan and lover of basketball analytics, I wanted to und
 
 | Team | Championship probability |
 |---|---:|
-| San Antonio Spurs | 52.12% |
-| Boston Celtics | 18.66% |
-| Houston Rockets | 7.67% |
-| Los Angeles Lakers | 6.95% |
-| Detroit Pistons | 3.46% |
-| Oklahoma City Thunder | 2.97% |
-| Minnesota Timberwolves | 1.99% |
-| Denver Nuggets | 1.96% |
-| Miami Heat | 1.84% |
-| New York Knicks | 1.33% |
-| Philadelphia 76ers | 0.63% |
-| Atlanta Hawks | 0.21% |
-| Portland Trail Blazers | 0.12% |
-| Orlando Magic | 0.05% |
-| Cleveland Cavaliers | 0.03% |
+| San Antonio Spurs | 50.12% |
+| Boston Celtics | 19.53% |
+| Houston Rockets | 7.85% |
+| Los Angeles Lakers | 7.17% |
+| Detroit Pistons | 3.50% |
+| Oklahoma City Thunder | 3.40% |
+| Miami Heat | 2.16% |
+| Denver Nuggets | 2.00% |
+| Minnesota Timberwolves | 1.94% |
+| New York Knicks | 1.27% |
+| Philadelphia 76ers | 0.60% |
+| Atlanta Hawks | 0.19% |
+| Portland Trail Blazers | 0.13% |
+| Orlando Magic | 0.06% |
+| Cleveland Cavaliers | 0.05% |
 | Memphis Grizzlies | 0.01% |
-| Phoenix Suns | 0.01% |
-| Dallas Mavericks | 0.00% |
-| Toronto Raptors | 0.00% |
-| Brooklyn Nets | 0.00% |
-| Chicago Bulls | 0.00% |
-| Charlotte Hornets | 0.00% |
+| Toronto Raptors | 0.01% |
 | Golden State Warriors | 0.00% |
+| Chicago Bulls | 0.00% |
+| Brooklyn Nets | 0.00% |
+| Charlotte Hornets | 0.00% |
+| Dallas Mavericks | 0.00% |
 | Indiana Pacers | 0.00% |
 | Los Angeles Clippers | 0.00% |
 | Milwaukee Bucks | 0.00% |
 | New Orleans Pelicans | 0.00% |
+| Phoenix Suns | 0.00% |
 | Sacramento Kings | 0.00% |
 | Utah Jazz | 0.00% |
 | Washington Wizards | 0.00% |
