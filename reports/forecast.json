@@ -2,99 +2,104 @@
   "season": 2027,
   "trained_through": 2026,
   "training_seasons": 25,
-  "games_through": "2026-12-19",
-  "checked_at": "2026-12-20T19:34:59.907050+00:00",
+  "games_through": "2026-12-20",
+  "checked_at": "2026-12-21T22:50:02.220426+00:00",
   "simulations": 50000,
   "forecast": "primary",
   "odds": [
     {
       "team": "SAS",
       "name": "San Antonio Spurs",
-      "title_probability": 0.39124
+      "title_probability": 0.39122
     },
     {
       "team": "BOS",
       "name": "Boston Celtics",
-      "title_probability": 0.25658
-    },
-    {
-      "team": "HOU",
-      "name": "Houston Rockets",
-      "title_probability": 0.11534
+      "title_probability": 0.30198
     },
     {
       "team": "LAL",
       "name": "Los Angeles Lakers",
-      "title_probability": 0.10718
+      "title_probability": 0.10314
     },
     {
-      "team": "DET",
-      "name": "Detroit Pistons",
-      "title_probability": 0.03838
+      "team": "HOU",
+      "name": "Houston Rockets",
+      "title_probability": 0.06446
     },
     {
       "team": "OKC",
       "name": "Oklahoma City Thunder",
-      "title_probability": 0.02704
+      "title_probability": 0.03596
+    },
+    {
+      "team": "DET",
+      "name": "Detroit Pistons",
+      "title_probability": 0.0322
     },
     {
       "team": "MIA",
       "name": "Miami Heat",
-      "title_probability": 0.01748
+      "title_probability": 0.02172
     },
     {
       "team": "DEN",
       "name": "Denver Nuggets",
-      "title_probability": 0.01444
+      "title_probability": 0.01884
     },
     {
       "team": "NYK",
       "name": "New York Knicks",
-      "title_probability": 0.01018
+      "title_probability": 0.01042
     },
     {
       "team": "MIN",
       "name": "Minnesota Timberwolves",
-      "title_probability": 0.00908
+      "title_probability": 0.00836
     },
     {
       "team": "PHI",
       "name": "Philadelphia 76ers",
-      "title_probability": 0.00724
+      "title_probability": 0.00808
     },
     {
       "team": "ATL",
       "name": "Atlanta Hawks",
-      "title_probability": 0.00424
+      "title_probability": 0.00182
     },
     {
       "team": "POR",
       "name": "Portland Trail Blazers",
-      "title_probability": 0.00064
+      "title_probability": 0.0009
     },
     {
       "team": "CLE",
       "name": "Cleveland Cavaliers",
-      "title_probability": 0.00044
+      "title_probability": 0.00036
     },
     {
       "team": "ORL",
       "name": "Orlando Magic",
-      "title_probability": 0.00034
+      "title_probability": 0.00018
     },
     {
       "team": "PHO",
       "name": "Phoenix Suns",
+      "title_probability": 0.00018
+    },
+    {
+      "team": "MEM",
+      "name": "Memphis Grizzlies",
       "title_probability": 0.0001
     },
     {
       "team": "TOR",
       "name": "Toronto Raptors",
-      "title_probability": 4e-05
+      "title_probability": 6e-05
     },
     {
-      "team": "MEM",
-      "name": "Memphis Grizzlies",
+      "team": "DAL",
+      "name": "Dallas Mavericks",
       "title_probability": 2e-05
     },
     {
@@ -110,11 +115,6 @@
     {
       "team": "CHO",
       "name": "Charlotte Hornets",
-      "title_probability": 0.0
-    },
-    {
-      "team": "DAL",
-      "name": "Dallas Mavericks",
       "title_probability": 0.0
     },
     {
