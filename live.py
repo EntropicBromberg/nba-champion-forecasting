@@ -7,7 +7,7 @@ import numpy as np
 import pandas as pd
 import requests
 from xgboost import XGBClassifier
-from data_pipeline import DATA, TARGET, TEAM_FEATURES, season_features, standardize, team_key, matchup
+from data_pipeline import DATA, TARGET, TEAM_FEATURES, season_features, standardize, team_key
 from scripts.fetch_reference import fetch
 from scripts.fetch_logs import season as fetch_logs
 from train import ARTIFACTS
@@ -85,16 +85,14 @@ def get_schedule(teams):
 
 def probability_tables(model, features, teams):
     """One batched XGBoost inference supplies all possible series and single-game matchups."""
-    indexed = teams.set_index('team',drop=False)
     codes = teams.team.tolist()
-    rows, keys = [], []
-    for rnd in range(1,5):
-        for i in range(len(codes)):
-            for j in range(i+1,len(codes)):
-                for home in [i,j]:
-                    for a,b in [(i,j),(j,i)]:
-                        rows.append(matchup(indexed,codes[a],codes[b],rnd,home=codes[home]))
-                        keys.append((rnd-1,a,b,home))
+    # Mirrored orientations stay adjacent, once per possible home team.
+    pairs = [(a,b,home) for i in range(len(codes)) for j in range(i+1,len(codes))
+             for home in [i,j] for a,b in [(i,j),(j,i)]]
+    keys = [(rnd,*pair) for rnd in range(4) for pair in pairs]
+    rnd,a,b,home = np.array(keys,dtype=np.int64).T
+    rows = {'d_'+f: teams['z_'+f].to_numpy()[a]-teams['z_'+f].to_numpy()[b] for f in TEAM_FEATURES}
+    rows.update(home_court=(home==a).astype(float),round=rnd+1)
     raw = model.predict_proba(pd.DataFrame(rows)[features])[:,1]
     probabilities = np.full((4,len(codes),len(codes),len(codes)),.5,dtype=np.float64)
     for k in range(0,len(keys),2):
