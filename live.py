@@ -90,7 +90,7 @@ def probability_tables(model, features, teams):
     pairs = [(a,b,home) for i in range(len(codes)) for j in range(i+1,len(codes))
              for home in [i,j] for a,b in [(i,j),(j,i)]]
     keys = [(rnd,*pair) for rnd in range(4) for pair in pairs]
-    rnd,a,b,home = np.array(keys).T
+    rnd,a,b,home = np.array(keys,dtype=np.int64).T
     rows = {'d_'+f: teams['z_'+f].to_numpy()[a]-teams['z_'+f].to_numpy()[b] for f in TEAM_FEATURES}
     rows.update(home_court=(home==a).astype(float),round=rnd+1)
     raw = model.predict_proba(pd.DataFrame(rows)[features])[:,1]
